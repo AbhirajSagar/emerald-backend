@@ -6,8 +6,7 @@ const PORT = process.env.PORT || 3000;
 app.get("/postback", (req, res) =>
 {
     const data = req.query;
-    console.log("Postback received:", data);
-    res.sendStatus(200);
+    res.json({ status: "success", data  });
 });
 
 app.listen(PORT, () =>
